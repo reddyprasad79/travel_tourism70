@@ -1,0 +1,351 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations Gallery - Explore India with Stackly Travel | Salem</title>
+  <meta name="description" content="Explore stunning destinations across South India with Stackly Travel and Tours. Browse our curated photo gallery of hill stations, beaches, heritage sites, and backwater escapes from Salem, Tamil Nadu.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/destinations.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo"><img class="brand-logo-image" src="assets/logo.png" alt="Stackly"></a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="destinations.html" class="nav-link active">Destinations</a>
+        <a href="blog.html" class="nav-link">Travel Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="signin.html" class="btn btn-glass">Sign In</a>
+        <a href="get-started.html" class="btn btn-primary">Get Started</a>
+        <button class="mobile-toggle" aria-label="Toggle Navigation"><i class="bi bi-list"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="destinations-hero">
+    <div class="container">
+      <div class="hq-badge reveal"><i class="bi bi-compass-fill"></i> Explore South India and Beyond</div>
+      <h1 class="reveal delay-1">Every Frame a <span>Dream Destination</span></h1>
+      <p class="reveal delay-2">From mist-covered Nilgiris to sun-kissed Goan shores, browse our curated gallery of breathtaking destinations hand-picked by Stackly's Salem travel experts.</p>
+      <div class="dest-stats-strip reveal delay-3">
+        <div class="dest-stat"><strong>520+</strong><span>Destinations</span></div>
+        <div class="dest-stat dest-stat-mid"><strong>15K+</strong><span>Happy Travelers</span></div>
+        <div class="dest-stat"><strong>4.9 &#9733;</strong><span>Avg. Rating</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-subtitle"><i class="bi bi-images text-primary"></i> Photo Gallery</div>
+        <h2 class="section-title">Explore <span>Our Destinations</span></h2>
+        <p class="section-desc">Click any photo to open the full-screen lightbox. Filter by your travel style.</p>
+      </div>
+
+      <div class="gallery-filter-bar reveal delay-1">
+        <button class="gallery-filter-btn active" data-filter="all"><i class="bi bi-grid-3x3-gap-fill"></i> All Destinations</button>
+        <button class="gallery-filter-btn" data-filter="hill"><i class="bi bi-tree-fill"></i> Hill Stations</button>
+        <button class="gallery-filter-btn" data-filter="beach"><i class="bi bi-water"></i> Beach Escapes</button>
+        <button class="gallery-filter-btn" data-filter="south"><i class="bi bi-geo-alt-fill"></i> South India</button>
+        <button class="gallery-filter-btn" data-filter="cultural"><i class="bi bi-building-fill"></i> Cultural</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item size-tall reveal delay-1" data-category="hill" data-title="Yercaud Jewel Hills" data-desc="Salem's own hill paradise, emerald lake, spice gardens and pagoda view" data-price="Rs.8,999/person" tabindex="0" role="button" aria-label="View Yercaud Hills">
+          <span class="gallery-cat-tag">Hill Station</span>
+          <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80" alt="Yercaud Hills Salem">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Hill Station</span><span class="gallery-overlay-price">Rs.8,999/person</span></div><div class="gallery-overlay-title">Yercaud Jewel Hills, Salem</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-wide reveal delay-2" data-category="south" data-title="Misty Munnar Tea Trails" data-desc="Rolling green carpets, chai plantations and Nilgiri Tahr safaris" data-price="Rs.14,499/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">South India</span>
+          <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=1200&q=80" alt="Munnar Tea Estate">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Kerala</span><span class="gallery-overlay-price">Rs.14,499/person</span></div><div class="gallery-overlay-title">Misty Munnar Tea Trails</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-normal reveal delay-3" data-category="hill" data-title="Ooty and Coonoor Heritage Express" data-desc="UNESCO Toy Train, botanical gardens and colonial bungalow stays" data-price="Rs.11,200/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">Hill Station</span>
+          <img src="https://images.unsplash.com/photo-1626014903708-3f1917f8b9e7?auto=format&fit=crop&w=800&q=80" alt="Ooty Nilgiri Train">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Nilgiris</span><span class="gallery-overlay-price">Rs.11,200/person</span></div><div class="gallery-overlay-title">Ooty Nilgiri Heritage</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-feature reveal delay-1" data-category="beach" data-title="Goa Beach Villa and Cruise" data-desc="Baga, Calangute, Dudhsagar Falls and private sunset catamaran" data-price="Rs.16,999/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">Beach</span>
+          <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80" alt="Goa Beach Palms">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Beach Escape</span><span class="gallery-overlay-price">Rs.16,999/person</span></div><div class="gallery-overlay-title">Goa, Sun Sand and Cruise</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-feature reveal delay-2" data-category="south" data-title="Alleppey Luxury Houseboat Cruise" data-desc="Venice of the East, private AC houseboat, village kayaking and seafood" data-price="Rs.18,500/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">Backwaters</span>
+          <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80" alt="Alleppey Kerala Houseboat">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Kerala</span><span class="gallery-overlay-price">Rs.18,500/person</span></div><div class="gallery-overlay-title">Alleppey Backwaters</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-tall reveal delay-3" data-category="cultural" data-title="Temple Kingdom Heritage Circuit" data-desc="Madurai, Tanjore and Rameswaram, VIP darshan and Chettinad cuisine" data-price="Rs.10,500/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">Cultural</span>
+          <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80" alt="Tamil Nadu Temple">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Heritage</span><span class="gallery-overlay-price">Rs.10,500/person</span></div><div class="gallery-overlay-title">Temple Kingdom Circuit</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-normal reveal delay-1" data-category="hill" data-title="Kodaikanal Princess of Hills" data-desc="Misty valleys, Coakers Walk and boat rides on pristine lake" data-price="Rs.9,800/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">Hill Station</span>
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=80" alt="Kodaikanal Lake">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Nilgiris</span><span class="gallery-overlay-price">Rs.9,800/person</span></div><div class="gallery-overlay-title">Kodaikanal Princess Hills</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-half reveal delay-2" data-category="beach" data-title="Andaman Island Paradise" data-desc="Radhanagar Beach, Havelock Island scuba diving and glass-bottom boat" data-price="Rs.24,500/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">Beach</span>
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80" alt="Andaman Islands Beach">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Island</span><span class="gallery-overlay-price">Rs.24,500/person</span></div><div class="gallery-overlay-title">Andaman Island Paradise</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-half reveal delay-3" data-category="south" data-title="Coorg Scotland of India" data-desc="Coffee estates, Dubare elephant camp and Abbey Falls trekking" data-price="Rs.12,800/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">South India</span>
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" alt="Coorg Coffee Estate">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Karnataka</span><span class="gallery-overlay-price">Rs.12,800/person</span></div><div class="gallery-overlay-title">Coorg Scotland of India</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-wide reveal delay-1" data-category="cultural" data-title="Varanasi Kashi Spiritual Journey" data-desc="Ganga Aarti, Kashi Vishwanath temple and evening boat ride on holy river" data-price="Rs.15,200/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">Cultural</span>
+          <img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80" alt="Varanasi Ghat">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Heritage</span><span class="gallery-overlay-price">Rs.15,200/person</span></div><div class="gallery-overlay-title">Varanasi Spiritual Journey</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-tall reveal delay-2" data-category="south" data-title="Wayanad Wildlife Escape" data-desc="Banasura Sagar dam, Edakkal caves and Muthanga wildlife safari" data-price="Rs.11,900/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">Wildlife</span>
+          <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80" alt="Wayanad Forest Kerala">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Kerala</span><span class="gallery-overlay-price">Rs.11,900/person</span></div><div class="gallery-overlay-title">Wayanad Wildlife Escape</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+
+        <div class="gallery-item size-normal reveal delay-3" data-category="beach" data-title="Pondicherry French Riviera of India" data-desc="White Town promenade, Auroville, seafood and colonial cafes" data-price="Rs.7,500/person" tabindex="0" role="button">
+          <span class="gallery-cat-tag">Beach</span>
+          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=800&q=80" alt="Pondicherry Promenade">
+          <div class="gallery-overlay">
+            <div><div class="gallery-overlay-meta"><span class="gallery-overlay-cat">Coastal</span><span class="gallery-overlay-price">Rs.7,500/person</span></div><div class="gallery-overlay-title">Pondicherry French Riviera</div></div>
+            <a href="get-started.html" class="gallery-overlay-cta"><i class="bi bi-send"></i> Plan this Trip</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:40px; background: rgba(248,250,252,0.8);">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-subtitle"><i class="bi bi-fire text-accent"></i> Top Picks for You</div>
+        <h2 class="section-title">Most <span>Booked Packages</span></h2>
+        <p class="section-desc">Trusted by thousands of families, couples, and solo explorers from Salem and across India.</p>
+      </div>
+      <div class="featured-dest-grid">
+        <div class="featured-dest-card reveal delay-1">
+          <div class="featured-dest-img"><img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80" alt="Yercaud"><span class="blog-category">Hill Station</span></div>
+          <div class="featured-dest-body">
+            <div><h3>Yercaud Jewel Hill Getaway</h3><p>Salem's closest hill retreat, emerald lake, orange groves and cool forest breezes. Perfect for weekend escapes.</p></div>
+            <div class="featured-dest-meta"><span class="featured-dest-price">Rs.8,999 / person</span><a href="get-started.html" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem;">Book Now <i class="bi bi-arrow-right"></i></a></div>
+          </div>
+        </div>
+        <div class="featured-dest-card reveal delay-2">
+          <div class="featured-dest-img"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=600&q=80" alt="Alleppey"><span class="blog-category">Backwaters</span></div>
+          <div class="featured-dest-body">
+            <div><h3>Alleppey Luxury Houseboat Cruise</h3><p>Float through Kerala's emerald backwater canals on a private AC houseboat with authentic Karimeen seafood dining.</p></div>
+            <div class="featured-dest-meta"><span class="featured-dest-price">Rs.18,500 / person</span><a href="get-started.html" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem;">Book Now <i class="bi bi-arrow-right"></i></a></div>
+          </div>
+        </div>
+        <div class="featured-dest-card reveal delay-3">
+          <div class="featured-dest-img"><img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=600&q=80" alt="Goa"><span class="blog-category">Beach</span></div>
+          <div class="featured-dest-body">
+            <div><h3>Goa Beach Villa and Sunset Cruise</h3><p>5 days of sun-drenched beaches, water sports at Baga, Dudhsagar Falls jeep safari and a private sunset catamaran.</p></div>
+            <div class="featured-dest-meta"><span class="featured-dest-price">Rs.16,999 / person</span><a href="get-started.html" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem;">Book Now <i class="bi bi-arrow-right"></i></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom:120px;">
+    <div class="container">
+      <div class="reveal-zoom" style="background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%);border-radius:var(--radius-lg);padding:60px 40px;color:#FFF;text-align:center;position:relative;overflow:hidden;box-shadow:var(--shadow-lg);">
+        <div style="position:absolute;top:-50px;right:-50px;width:220px;height:220px;background:rgba(255,255,255,0.1);border-radius:50%;"></div>
+        <span style="background:rgba(255,255,255,0.2);color:#FFF;padding:8px 18px;border-radius:30px;font-weight:700;margin-bottom:16px;display:inline-block;font-size:0.85rem;"><i class="bi bi-headset"></i> Free Consultation</span>
+        <h2 style="font-size:2.4rem;color:#FFF;margin-bottom:16px;position:relative;">Can't Decide? Our Salem Experts Will Help</h2>
+        <p style="max-width:560px;margin:0 auto 30px;color:rgba(255,255,255,0.85);font-size:1.1rem;position:relative;">Call or WhatsApp our 24/7 Salem concierge for a free, personalized itinerary consultation. Zero pressure booking.</p>
+        <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative;">
+          <a href="get-started.html" class="btn btn-accent">Get Free Itinerary <i class="bi bi-arrow-right"></i></a>
+          <a href="https://wa.me/919842755432" target="_blank" class="btn btn-glass" style="color:#FFF;border-color:rgba(255,255,255,0.4);"><i class="bi bi-whatsapp" style="color:#25D366;"></i> WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo mb-3"><img class="brand-logo-image" src="assets/logo.png" alt="Stackly"></a>
+          <p>Stackly Travel &amp; Tours is a premier travel agency headquartered in Salem, Tamil Nadu, India. Providing authentic, high-converting holiday packages across India.</p>
+          <div class="social-links">
+            <a href="404.html" class="social-icon"><i class="bi bi-facebook"></i></a>
+            <a href="404.html" class="social-icon"><i class="bi bi-instagram"></i></a>
+            <a href="404.html" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+            <a href="404.html" class="social-icon"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Stackly</a></li>
+            <li><a href="destinations.html"><i class="bi bi-chevron-right"></i> Destinations</a></li>
+            <li><a href="blog.html"><i class="bi bi-chevron-right"></i> Travel Blog</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Top Destinations</h4>
+          <ul class="footer-links">
+            <li><a href="destinations.html"><i class="bi bi-chevron-right"></i> Yercaud Salem</a></li>
+            <li><a href="destinations.html"><i class="bi bi-chevron-right"></i> Munnar Tea Estate</a></li>
+            <li><a href="destinations.html"><i class="bi bi-chevron-right"></i> Ooty Nilgiris</a></li>
+            <li><a href="destinations.html"><i class="bi bi-chevron-right"></i> Alleppey Houseboats</a></li>
+            <li><a href="destinations.html"><i class="bi bi-chevron-right"></i> Goa Beaches</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Salem HQ Address</h4>
+          <div class="footer-contact-item"><i class="bi bi-geo-alt-fill"></i><span>Junction Main Road, Five Roads,<br>Salem, Tamil Nadu - 636004, India</span></div>
+          <div class="footer-contact-item"><i class="bi bi-telephone-fill"></i><span>+91 98427 55432</span></div>
+          <div class="footer-contact-item"><i class="bi bi-envelope-fill"></i><span>explore@stacklytravel.com</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Stackly Travel &amp; Tours. All rights reserved. Headquartered in Salem, Tamil Nadu, India.</p>
+        <div style="display:flex;gap:20px;"><a href="404.html">Privacy Policy</a><a href="404.html">Terms of Service</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox-overlay" id="lightboxOverlay" role="dialog" aria-modal="true" aria-label="Destination photo viewer">
+    <div class="lightbox-content" id="lightboxContent">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-info">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://wa.me/919842755432?text=Hi%20Stackly!%20I'm%20interested%20in%20a%20tour%20package." target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i><span class="whatsapp-fab-label">Chat Now</span><span class="whatsapp-fab-ripple"></span>
+  </a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-chevron-up"></i></button>
+
+  <script src="js/main.js"></script>
+  <script>
+    const filterBtns = document.querySelectorAll('.gallery-filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+        galleryItems.forEach(item => {
+          item.classList.toggle('gallery-hidden', filter !== 'all' && item.getAttribute('data-category') !== filter);
+        });
+      });
+    });
+
+    const lightboxOverlay = document.getElementById('lightboxOverlay');
+    const lightboxImg     = document.getElementById('lightboxImg');
+    const lightboxTitle   = document.getElementById('lightboxTitle');
+    const lightboxDesc    = document.getElementById('lightboxDesc');
+    const lightboxClose   = document.getElementById('lightboxClose');
+    const lightboxPrev    = document.getElementById('lightboxPrev');
+    const lightboxNext    = document.getElementById('lightboxNext');
+    let activeItems = [], currentIndex = 0;
+
+    function openLightbox(item) {
+      const img = item.querySelector('img');
+      lightboxImg.src = img.src; lightboxImg.alt = img.alt;
+      lightboxTitle.textContent = item.getAttribute('data-title') || '';
+      const desc = item.getAttribute('data-desc') || '';
+      const price = item.getAttribute('data-price') || '';
+      lightboxDesc.textContent = desc + (price ? '  |  ' + price : '');
+      lightboxOverlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      activeItems = [...galleryItems].filter(i => !i.classList.contains('gallery-hidden'));
+      currentIndex = activeItems.indexOf(item);
+    }
+    function closeLightbox() { lightboxOverlay.classList.remove('active'); document.body.style.overflow = ''; }
+    function navigateLightbox(dir) {
+      currentIndex = (currentIndex + dir + activeItems.length) % activeItems.length;
+      const item = activeItems[currentIndex];
+      const img = item.querySelector('img');
+      lightboxImg.src = img.src; lightboxImg.alt = img.alt;
+      lightboxTitle.textContent = item.getAttribute('data-title') || '';
+      const desc = item.getAttribute('data-desc') || '';
+      const price = item.getAttribute('data-price') || '';
+      lightboxDesc.textContent = desc + (price ? '  |  ' + price : '');
+    }
+    galleryItems.forEach(item => {
+      item.addEventListener('click', () => openLightbox(item));
+      item.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') openLightbox(item); });
+    });
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightboxPrev.addEventListener('click', e => { e.stopPropagation(); navigateLightbox(-1); });
+    lightboxNext.addEventListener('click', e => { e.stopPropagation(); navigateLightbox(1); });
+    lightboxOverlay.addEventListener('click', e => { if (e.target === lightboxOverlay) closeLightbox(); });
+    document.addEventListener('keydown', e => {
+      if (!lightboxOverlay.classList.contains('active')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') navigateLightbox(-1);
+      if (e.key === 'ArrowRight') navigateLightbox(1);
+    });
+  </script>
+</body>
+</html>

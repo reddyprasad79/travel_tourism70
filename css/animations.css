@@ -1,0 +1,330 @@
+/* ==========================================================================
+   STACKLY TRAVEL & TOURS - ANIMATIONS & 3D FLIP CARDS
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. 3D Flip Card System (For Tour Packages & Destinations)
+   -------------------------------------------------------------------------- */
+.flip-card-wrapper {
+  perspective: 1200px;
+  min-height: 460px;
+  width: 100%;
+}
+
+.flip-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 460px;
+  border-radius: var(--radius-lg);
+  transform-style: preserve-3d;
+  transition: transform 0.8s cubic-bezier(0.34, 1.25, 0.64, 1);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Hover or manual flip trigger */
+.flip-card-wrapper:hover .flip-card,
+.flip-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-lg);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+
+/* Front Face Styling */
+.flip-card-front {
+  background: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-light);
+  z-index: 2;
+}
+
+.flip-card-img {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+}
+
+.flip-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.flip-card-wrapper:hover .flip-card-img img {
+  transform: scale(1.08);
+}
+
+.flip-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(8px);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.flip-price-tag {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-hover) 100%);
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 1.1rem;
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  box-shadow: 0 4px 15px rgba(255, 81, 47, 0.4);
+}
+
+.flip-card-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+}
+
+.flip-card-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--dark-heading);
+}
+
+.flip-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.flip-card-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.flip-hint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px stroke var(--border-light);
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.flip-hint i {
+  animation: flipIconPulse 1.5s infinite alternate;
+}
+
+@keyframes flipIconPulse {
+  from { transform: translateX(0); }
+  to { transform: translateX(5px); }
+}
+
+/* Back Face Styling (180deg Flipped) */
+.flip-card-back {
+  transform: rotateY(180deg);
+  background: linear-gradient(145deg, #0F172A 0%, #1E293B 100%);
+  color: #FFFFFF;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid rgba(0, 114, 255, 0.3);
+  box-shadow: inset 0 0 30px rgba(0, 114, 255, 0.15);
+}
+
+.flip-back-header h4 {
+  color: #FFFFFF;
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+}
+
+.flip-back-header p {
+  color: var(--primary-light);
+  font-size: 0.85rem;
+  font-weight: 600;
+
+}
+
+.flip-highlights {
+  margin: 18px 0;
+}
+
+.flip-highlights h5 {
+  color: #94A3B8;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.flip-highlights ul li {
+  font-size: 0.9rem;
+  color: #E2E8F0;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.flip-highlights ul li i {
+  color: var(--success);
+  font-size: 0.9rem;
+}
+
+.flip-back-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.flip-back-actions .btn {
+  flex: 1;
+}
+
+/* --------------------------------------------------------------------------
+   2. Scroll Reveal Animations (Intersection Observer Targets)
+   -------------------------------------------------------------------------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-zoom {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+/* When in view */
+.reveal.active,
+.reveal-left.active,
+.reveal-right.active,
+.reveal-zoom.active {
+  opacity: 1;
+  transform: translateY(0) translateX(0) scale(1);
+}
+
+/* Stagger Delays */
+.delay-1 { transition-delay: 0.15s; }
+.delay-2 { transition-delay: 0.3s; }
+.delay-3 { transition-delay: 0.45s; }
+.delay-4 { transition-delay: 0.6s; }
+
+/* --------------------------------------------------------------------------
+   3. Hover Micro-Animations & Dynamic Floating Effects
+   -------------------------------------------------------------------------- */
+.hover-float {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.hover-float:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.hover-tilt {
+  transition: transform 0.4s ease;
+  transform-style: preserve-3d;
+}
+
+.animate-float {
+  animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(1deg); }
+}
+
+.animate-pulse-slow {
+  animation: pulseSlow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulseSlow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.05); }
+}
+
+.glow-effect {
+  position: relative;
+}
+
+.glow-effect::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, var(--primary), var(--secondary), var(--accent));
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.glow-effect:hover::before {
+  opacity: 1;
+}
+
+/* Glowing play icon ring for videos */
+.play-btn-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.play-btn-ripple {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: rgba(0, 114, 255, 0.4);
+  animation: ripple 2s infinite ease-out;
+}
+
+@keyframes ripple {
+  0% { transform: scale(0.9); opacity: 0.8; }
+  100% { transform: scale(1.7); opacity: 0; }
+}

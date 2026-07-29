@@ -1,0 +1,982 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stackly - Modern Travel & Tour Booking | Salem, Tamil Nadu</title>
+  <meta name="description" content="Explore world-class tour packages, hill stations, cultural journeys and beach escapes with Stackly Travel & Tours, headquartered in Salem, Tamil Nadu, India.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Core Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       SITE HEADER / NAVBAR
+       ========================================== -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <img class="brand-logo-image" src="assets/logo.png" alt="Stackly">
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="destinations.html" class="nav-link">Destinations</a>
+        <a href="blog.html" class="nav-link">Travel Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="signin.html" class="btn btn-glass">Sign In</a>
+        <a href="get-started.html" class="btn btn-primary">Get Started</a>
+        <button class="mobile-toggle" aria-label="Toggle Navigation">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       SECTION 1: HERO SECTION
+       ========================================== -->
+  <section class="hero-section">
+    <div class="hero-bg-shapes">
+      <div class="shape-blob blob-1"></div>
+      <div class="shape-blob blob-2"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <!-- Left Hero Text & Search Widget -->
+        <div class="hero-text reveal-left">
+          <div class="section-subtitle">
+            <i class="bi bi-geo-alt-fill text-accent"></i> Headquartered in Salem, Tamil Nadu, India
+          </div>
+          <h1 class="hero-title">
+            Discover Unforgettable <span>Journeys &amp; Tours</span>
+          </h1>
+          <p class="hero-desc">
+            Experience hand-picked holiday packages, serene hill station retreats, and curated cultural expeditions with Stackly’s 24/7 dedicated travel concierges.
+          </p>
+
+          <!-- Glassmorphism Travel Search Bar Widget -->
+          <div class="search-widget">
+            <div class="search-tabs">
+              <button class="search-tab-btn active"><i class="bi bi-compass"></i> Tour Packages</button>
+              <button class="search-tab-btn"><i class="bi bi-building"></i> Luxury Stays</button>
+              <button class="search-tab-btn"><i class="bi bi-car-front-fill"></i> Cabs &amp; Transfers</button>
+            </div>
+
+            <form id="heroSearchForm" class="search-grid">
+              <div class="search-field">
+                <label><i class="bi bi-geo-alt text-primary"></i> Where to?</label>
+                <input type="text" id="searchDestination" placeholder="e.g. Yercaud, Munnar, Goa" required>
+              </div>
+              <div class="search-field">
+                <label><i class="bi bi-calendar-event text-primary"></i> Travel Date</label>
+                <input type="date" id="searchDate">
+              </div>
+              <div class="search-field">
+                <label><i class="bi bi-people text-primary"></i> Guests</label>
+                <select id="searchGuests">
+                  <option value="1">1 Traveler</option>
+                  <option value="2" selected>2 Travelers</option>
+                  <option value="4">4+ Group Tour</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-accent">
+                <i class="bi bi-search"></i> Search
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right Hero Visual Card with Badges -->
+        <div class="hero-visual reveal-right delay-2">
+          <div class="hero-image-card hover-tilt">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Tropical Escape Destination">
+            
+            <div class="floating-badge-card pos-1 animate-float">
+              <i class="bi bi-star-fill text-warning fs-4"></i>
+              <div>
+                <strong style="display:block; font-size: 1rem; color: #0F172A;">4.9 / 5 Rating</strong>
+                <span style="font-size: 0.8rem; color: #64748B;">From 12,500+ Travelers</span>
+              </div>
+            </div>
+
+            <div class="floating-badge-card pos-2 animate-float" style="animation-delay: 2s;">
+              <i class="bi bi-shield-check text-success fs-4"></i>
+              <div>
+                <strong style="display:block; font-size: 1rem; color: #0F172A;">Verified Guides</strong>
+                <span style="font-size: 0.8rem; color: #64748B;">Local Salem Experts</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 2: POPULAR PACKAGES (3D FLIP CARDS)
+       ========================================== -->
+  <section id="popular-packages" class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-subtitle">
+          <i class="bi bi-fire text-accent"></i> Top Trending Destinations
+        </div>
+        <h2 class="section-title">
+          Explore Popular <span>Tour Packages</span>
+        </h2>
+        <p class="section-desc">
+          Hover or tap on any package card to experience the interactive 3D flip effect and preview full itinerary details!
+        </p>
+
+        <!-- Category Filter Buttons -->
+        <div class="search-tabs justify-content-center mb-5" style="justify-content: center; display: inline-flex;">
+          <button class="search-tab-btn package-filter-btn active" data-filter="all">All Packages</button>
+          <button class="search-tab-btn package-filter-btn" data-filter="hill">Hill Stations</button>
+          <button class="search-tab-btn package-filter-btn" data-filter="south">South India</button>
+          <button class="search-tab-btn package-filter-btn" data-filter="beach">Beach Escapes</button>
+          <button class="search-tab-btn package-filter-btn" data-filter="cultural">Cultural</button>
+        </div>
+      </div>
+
+      <!-- 3D Flip Cards Grid -->
+      <div class="row g-4" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 30px;">
+        
+        <!-- Package Card 1: Yercaud Salem Gateway -->
+        <div class="package-card-item reveal delay-1" data-category="hill">
+          <div class="flip-card-wrapper">
+            <div class="flip-card">
+              <!-- FRONT FACE -->
+              <div class="flip-card-front">
+                <div class="flip-card-img">
+                  <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80" alt="Yercaud Hills Salem">
+                  <span class="flip-badge"><i class="bi bi-geo-alt-fill"></i> Salem, TN</span>
+                  <span class="flip-price-tag">₹8,999 / person</span>
+                </div>
+                <div class="flip-card-body">
+                  <div>
+                    <h3 class="flip-card-title">Yercaud Jewel Hill Getaway</h3>
+                    <div class="flip-card-meta">
+                      <span><i class="bi bi-clock"></i> 3 Days / 2 Nights</span>
+                      <span><i class="bi bi-star-fill text-warning"></i> 4.9 (420)</span>
+                    </div>
+                  </div>
+                  <div class="flip-hint">
+                    <span><i class="bi bi-arrow-repeat"></i> Hover or Tap to Flip Card</span>
+                    <button class="btn btn-outline btn-sm trigger-flip">Flip <i class="bi bi-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+              <!-- BACK FACE -->
+              <div class="flip-card-back">
+                <div>
+                  <div class="flip-back-header">
+                    <h4>Yercaud Hills Experience</h4>
+                    <p>Origin: Salem Head Office Pickup</p>
+                  </div>
+                  <div class="flip-highlights">
+                    <h5>Package Highlights</h5>
+                    <ul>
+                      <li><i class="bi bi-check-circle-fill"></i> Emerald Lake &amp; Botanical Garden tour</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Pagoda Point sunset view point</li>
+                      <li><i class="bi bi-check-circle-fill"></i> 4-Star Resort Stay with complimentary meals</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Private AC SUV transport from Salem</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="flip-back-actions">
+                  <button class="btn btn-accent trigger-book-now" data-package="Yercaud Jewel Hill Getaway">Book Now</button>
+                  <button class="btn btn-outline btn-sm trigger-flip" style="color:#fff; border-color:rgba(255,255,255,0.4)">Back</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package Card 2: Munnar Tea Gardens -->
+        <div class="package-card-item reveal delay-2" data-category="south">
+          <div class="flip-card-wrapper">
+            <div class="flip-card">
+              <!-- FRONT FACE -->
+              <div class="flip-card-front">
+                <div class="flip-card-img">
+                  <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=800&q=80" alt="Munnar Tea Estate">
+                  <span class="flip-badge"><i class="bi bi-geo-alt-fill"></i> Kerala</span>
+                  <span class="flip-price-tag">₹14,499 / person</span>
+                </div>
+                <div class="flip-card-body">
+                  <div>
+                    <h3 class="flip-card-title">Misty Munnar &amp; Tea Trails</h3>
+                    <div class="flip-card-meta">
+                      <span><i class="bi bi-clock"></i> 4 Days / 3 Nights</span>
+                      <span><i class="bi bi-star-fill text-warning"></i> 5.0 (680)</span>
+                    </div>
+                  </div>
+                  <div class="flip-hint">
+                    <span><i class="bi bi-arrow-repeat"></i> Hover or Tap to Flip Card</span>
+                    <button class="btn btn-outline btn-sm trigger-flip">Flip <i class="bi bi-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+              <!-- BACK FACE -->
+              <div class="flip-card-back">
+                <div>
+                  <div class="flip-back-header">
+                    <h4>Munnar Tea Trails</h4>
+                    <p>Exclusive Nature Trekking &amp; Luxury Stays</p>
+                  </div>
+                  <div class="flip-highlights">
+                    <h5>Package Highlights</h5>
+                    <ul>
+                      <li><i class="bi bi-check-circle-fill"></i> Tea plantation walks &amp; tasting</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Eravikulam National Park Nilgiri Tahr safari</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Mattupetty Dam boat ride</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Luxury hill cottage with campfire</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="flip-back-actions">
+                  <button class="btn btn-accent trigger-book-now" data-package="Misty Munnar &amp; Tea Trails">Book Now</button>
+                  <button class="btn btn-outline btn-sm trigger-flip" style="color:#fff; border-color:rgba(255,255,255,0.4)">Back</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package Card 3: Ooty Queen of Hills -->
+        <div class="package-card-item reveal delay-3" data-category="hill">
+          <div class="flip-card-wrapper">
+            <div class="flip-card">
+              <!-- FRONT FACE -->
+              <div class="flip-card-front">
+                <div class="flip-card-img">
+                  <img src="https://images.unsplash.com/photo-1626014903708-3f1917f8b9e7?auto=format&fit=crop&w=800&q=80" alt="Ooty Nilgiri Train">
+                  <span class="flip-badge"><i class="bi bi-geo-alt-fill"></i> Nilgiris, TN</span>
+                  <span class="flip-price-tag">₹11,200 / person</span>
+                </div>
+                <div class="flip-card-body">
+                  <div>
+                    <h3 class="flip-card-title">Ooty &amp; Coonoor Heritage Express</h3>
+                    <div class="flip-card-meta">
+                      <span><i class="bi bi-clock"></i> 3 Days / 2 Nights</span>
+                      <span><i class="bi bi-star-fill text-warning"></i> 4.8 (310)</span>
+                    </div>
+                  </div>
+                  <div class="flip-hint">
+                    <span><i class="bi bi-arrow-repeat"></i> Hover or Tap to Flip Card</span>
+                    <button class="btn btn-outline btn-sm trigger-flip">Flip <i class="bi bi-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+              <!-- BACK FACE -->
+              <div class="flip-card-back">
+                <div>
+                  <div class="flip-back-header">
+                    <h4>Nilgiri Mountain Rail Tour</h4>
+                    <p>Heritage Toy Train &amp; Pine Forests</p>
+                  </div>
+                  <div class="flip-highlights">
+                    <h5>Package Highlights</h5>
+                    <ul>
+                      <li><i class="bi bi-check-circle-fill"></i> UNESCO Toy Train experience</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Ooty Lake boating &amp; Botanical Garden</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Doddabetta Peak panoramic view</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Heritage British bungalow stay</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="flip-back-actions">
+                  <button class="btn btn-accent trigger-book-now" data-package="Ooty &amp; Coonoor Heritage Express">Book Now</button>
+                  <button class="btn btn-outline btn-sm trigger-flip" style="color:#fff; border-color:rgba(255,255,255,0.4)">Back</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package Card 4: Goa Sun & Sand -->
+        <div class="package-card-item reveal delay-1" data-category="beach">
+          <div class="flip-card-wrapper">
+            <div class="flip-card">
+              <!-- FRONT FACE -->
+              <div class="flip-card-front">
+                <div class="flip-card-img">
+                  <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80" alt="Goa Beach Palms">
+                  <span class="flip-badge"><i class="bi bi-geo-alt-fill"></i> Goa</span>
+                  <span class="flip-price-tag">₹16,999 / person</span>
+                </div>
+                <div class="flip-card-body">
+                  <div>
+                    <h3 class="flip-card-title">Goa Beach Villa &amp; Cruise</h3>
+                    <div class="flip-card-meta">
+                      <span><i class="bi bi-clock"></i> 5 Days / 4 Nights</span>
+                      <span><i class="bi bi-star-fill text-warning"></i> 4.9 (890)</span>
+                    </div>
+                  </div>
+                  <div class="flip-hint">
+                    <span><i class="bi bi-arrow-repeat"></i> Hover or Tap to Flip Card</span>
+                    <button class="btn btn-outline btn-sm trigger-flip">Flip <i class="bi bi-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+              <!-- BACK FACE -->
+              <div class="flip-card-back">
+                <div>
+                  <div class="flip-back-header">
+                    <h4>Goa Coastal Bliss</h4>
+                    <p>Private Beachfront Villa Stay</p>
+                  </div>
+                  <div class="flip-highlights">
+                    <h5>Package Highlights</h5>
+                    <ul>
+                      <li><i class="bi bi-check-circle-fill"></i> Sunset Catamaran Yacht Cruise</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Water sports at Baga &amp; Calangute</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Dudhsagar Waterfalls jeep safari</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Old Goa Portuguese churches tour</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="flip-back-actions">
+                  <button class="btn btn-accent trigger-book-now" data-package="Goa Beach Villa &amp; Cruise">Book Now</button>
+                  <button class="btn btn-outline btn-sm trigger-flip" style="color:#fff; border-color:rgba(255,255,255,0.4)">Back</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package Card 5: Madurai & Rameswaram Cultural -->
+        <div class="package-card-item reveal delay-2" data-category="cultural">
+          <div class="flip-card-wrapper">
+            <div class="flip-card">
+              <!-- FRONT FACE -->
+              <div class="flip-card-front">
+                <div class="flip-card-img">
+                  <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80" alt="Tamil Nadu Temple Architecture">
+                  <span class="flip-badge"><i class="bi bi-geo-alt-fill"></i> Tamil Nadu</span>
+                  <span class="flip-price-tag">₹10,500 / person</span>
+                </div>
+                <div class="flip-card-body">
+                  <div>
+                    <h3 class="flip-card-title">Temple Kingdom Heritage Circuit</h3>
+                    <div class="flip-card-meta">
+                      <span><i class="bi bi-clock"></i> 4 Days / 3 Nights</span>
+                      <span><i class="bi bi-star-fill text-warning"></i> 4.9 (510)</span>
+                    </div>
+                  </div>
+                  <div class="flip-hint">
+                    <span><i class="bi bi-arrow-repeat"></i> Hover or Tap to Flip Card</span>
+                    <button class="btn btn-outline btn-sm trigger-flip">Flip <i class="bi bi-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+              <!-- BACK FACE -->
+              <div class="flip-card-back">
+                <div>
+                  <div class="flip-back-header">
+                    <h4>Tamil Cultural Odyssey</h4>
+                    <p>Madurai, Tanjore &amp; Rameswaram</p>
+                  </div>
+                  <div class="flip-highlights">
+                    <h5>Package Highlights</h5>
+                    <ul>
+                      <li><i class="bi bi-check-circle-fill"></i> Meenakshi Amman Temple VIP Darshan</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Brihadeeswarar Temple UNESCO monument</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Pamban Bridge sea view experience</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Traditional Chettinad cuisine feast</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="flip-back-actions">
+                  <button class="btn btn-accent trigger-book-now" data-package="Temple Kingdom Heritage Circuit">Book Now</button>
+                  <button class="btn btn-outline btn-sm trigger-flip" style="color:#fff; border-color:rgba(255,255,255,0.4)">Back</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package Card 6: Kerala Backwaters Luxury Houseboat -->
+        <div class="package-card-item reveal delay-3" data-category="south">
+          <div class="flip-card-wrapper">
+            <div class="flip-card">
+              <!-- FRONT FACE -->
+              <div class="flip-card-front">
+                <div class="flip-card-img">
+                  <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80" alt="Alleppey Kerala Houseboat">
+                  <span class="flip-badge"><i class="bi bi-geo-alt-fill"></i> Alleppey</span>
+                  <span class="flip-price-tag">₹18,500 / person</span>
+                </div>
+                <div class="flip-card-body">
+                  <div>
+                    <h3 class="flip-card-title">Alleppey Luxury Houseboat Cruise</h3>
+                    <div class="flip-card-meta">
+                      <span><i class="bi bi-clock"></i> 3 Days / 2 Nights</span>
+                      <span><i class="bi bi-star-fill text-warning"></i> 5.0 (940)</span>
+                    </div>
+                  </div>
+                  <div class="flip-hint">
+                    <span><i class="bi bi-arrow-repeat"></i> Hover or Tap to Flip Card</span>
+                    <button class="btn btn-outline btn-sm trigger-flip">Flip <i class="bi bi-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+              <!-- BACK FACE -->
+              <div class="flip-card-back">
+                <div>
+                  <div class="flip-back-header">
+                    <h4>Venice of the East</h4>
+                    <p>All-Inclusive Private AC Houseboat</p>
+                  </div>
+                  <div class="flip-highlights">
+                    <h5>Package Highlights</h5>
+                    <ul>
+                      <li><i class="bi bi-check-circle-fill"></i> Private AC Bedrooms with river balcony</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Authentic Karimeen seafood dining</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Village canal kayaking tour</li>
+                      <li><i class="bi bi-check-circle-fill"></i> Sunset lagoon view lounge</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="flip-back-actions">
+                  <button class="btn btn-accent trigger-book-now" data-package="Alleppey Luxury Houseboat Cruise">Book Now</button>
+                  <button class="btn btn-outline btn-sm trigger-flip" style="color:#fff; border-color:rgba(255,255,255,0.4)">Back</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 2.5: SPECIAL OFFERS COUNTDOWN BANNER
+       ========================================== -->
+  <section class="offers-banner-section">
+    <div class="container">
+      <div class="offers-banner reveal-zoom">
+        <div class="offers-banner-left">
+          <span class="offers-pill"><i class="bi bi-lightning-charge-fill"></i> Limited Time Offer</span>
+          <h2>Monsoon Escape Deals — Up to <span>35% OFF</span></h2>
+          <p>Book any package before the offer expires and lock in the lowest price. Verified stays, no hidden charges.</p>
+          <a href="get-started.html" class="btn btn-accent">Grab the Deal <i class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="offers-banner-right">
+          <div class="countdown-label"><i class="bi bi-clock-history"></i> Offer Expires In</div>
+          <div class="countdown-timer" id="offerCountdown">
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cdDays">00</span>
+              <span class="countdown-unit-label">Days</span>
+            </div>
+            <div class="countdown-colon">:</div>
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cdHours">00</span>
+              <span class="countdown-unit-label">Hours</span>
+            </div>
+            <div class="countdown-colon">:</div>
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cdMins">00</span>
+              <span class="countdown-unit-label">Mins</span>
+            </div>
+            <div class="countdown-colon">:</div>
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cdSecs">00</span>
+              <span class="countdown-unit-label">Secs</span>
+            </div>
+          </div>
+          <div class="offers-packages-preview">
+            <span><i class="bi bi-check2-circle"></i> Yercaud Hills</span>
+            <span><i class="bi bi-check2-circle"></i> Munnar Tea Trails</span>
+            <span><i class="bi bi-check2-circle"></i> Alleppey Houseboat</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 3: WHY CHOOSE STACKLY
+       ========================================== -->
+  <section class="section" style="background: rgba(241, 245, 249, 0.6);">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-subtitle">
+          <i class="bi bi-award-fill text-primary"></i> Premium Quality Service
+        </div>
+        <h2 class="section-title">
+          Why Travelers Choose <span>Stackly</span>
+        </h2>
+        <p class="section-desc">
+          We combine local Salem hospitality with global travel standards to make every journey seamless and memorable.
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; margin-top: 50px;">
+        
+        <div class="hover-float reveal delay-1" style="background: #FFFFFF; padding: 36px 28px; border-radius: var(--radius-lg); border: 1px solid var(--border-light); text-align: center;">
+          <div style="width: 70px; height: 70px; background: rgba(0, 114, 255, 0.1); color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-size: 2rem;">
+            <i class="bi bi-cash-coin"></i>
+          </div>
+          <h3 style="font-size: 1.3rem; margin-bottom: 12px;">Best Price Guarantee</h3>
+          <p style="color: var(--muted); font-size: 0.95rem;">
+            Direct resort contracts and zero hidden convenience charges ensure top tier value.
+          </p>
+        </div>
+
+        <div class="hover-float reveal delay-2" style="background: #FFFFFF; padding: 36px 28px; border-radius: var(--radius-lg); border: 1px solid var(--border-light); text-align: center;">
+          <div style="width: 70px; height: 70px; background: rgba(255, 81, 47, 0.1); color: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-size: 2rem;">
+            <i class="bi bi-headset"></i>
+          </div>
+          <h3 style="font-size: 1.3rem; margin-bottom: 12px;">24/7 Salem Concierge</h3>
+          <p style="color: var(--muted); font-size: 0.95rem;">
+            Dedicated travel manager assigned to your trip from pickup to safe drop-off back home.
+          </p>
+        </div>
+
+        <div class="hover-float reveal delay-3" style="background: #FFFFFF; padding: 36px 28px; border-radius: var(--radius-lg); border: 1px solid var(--border-light); text-align: center;">
+          <div style="width: 70px; height: 70px; background: rgba(16, 185, 129, 0.1); color: var(--success); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-size: 2rem;">
+            <i class="bi bi-shield-check"></i>
+          </div>
+          <h3 style="font-size: 1.3rem; margin-bottom: 12px;">Verified Safe Stays</h3>
+          <p style="color: var(--muted); font-size: 0.95rem;">
+            Inspected hotels, certified drivers, and sanitized luxury vehicles for maximum comfort.
+          </p>
+        </div>
+
+        <div class="hover-float reveal delay-4" style="background: #FFFFFF; padding: 36px 28px; border-radius: var(--radius-lg); border: 1px solid var(--border-light); text-align: center;">
+          <div style="width: 70px; height: 70px; background: rgba(245, 158, 11, 0.1); color: var(--warning); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-size: 2rem;">
+            <i class="bi bi-calendar2-check-fill"></i>
+          </div>
+          <h3 style="font-size: 1.3rem; margin-bottom: 12px;">Flexible Cancellations</h3>
+          <p style="color: var(--muted); font-size: 0.95rem;">
+            Easy date modifications and transparent refund policies with no hassle.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 4: STATS COUNTER & VIDEO EXPERIENCE
+       ========================================== -->
+  <section class="section" style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); color: #FFFFFF; overflow: hidden;">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+        
+        <!-- Video Box -->
+        <div class="reveal-left" style="position: relative; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1000&q=80" alt="Stackly Travel Experience" style="width: 100%; height: 380px; object-fit: cover;">
+          <div style="position: absolute; inset: 0; background: rgba(15, 23, 42, 0.4); display: flex; align-items: center; justify-content: center;">
+            <a href="#" class="play-btn-wrapper trigger-video" style="width: 80px; height: 80px; background: var(--accent); color: #FFF; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: var(--shadow-accent-glow);">
+              <div class="play-btn-ripple"></div>
+              <i class="bi bi-play-fill" style="margin-left: 4px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Animated Stats Content -->
+        <div class="reveal-right">
+          <div class="section-subtitle" style="background: rgba(0, 114, 255, 0.2); color: var(--primary-light);">
+            <i class="bi bi-bar-chart-line-fill"></i> Proven Excellence
+          </div>
+          <h2 class="section-title" style="color: #FFFFFF;">
+            Creating Unforgettable Memories Since <span>2020</span>
+          </h2>
+          <p style="color: #94A3B8; font-size: 1.1rem; margin-bottom: 36px;">
+            Headquartered in Salem, Tamil Nadu, Stackly has empowered over 15,000 travelers to explore breathtaking hills, pristine beaches, and rich cultural heritage sites across India.
+          </p>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+            <div>
+              <div style="font-size: 3rem; font-weight: 800; color: var(--secondary);" class="counter-val" data-target="15000" data-suffix="+">0</div>
+              <p style="color: #94A3B8; font-weight: 600;">Happy Travelers</p>
+            </div>
+            <div>
+              <div style="font-size: 3rem; font-weight: 800; color: var(--accent);" class="counter-val" data-target="520" data-suffix="+">0</div>
+              <p style="color: #94A3B8; font-weight: 600;">Curated Tour Routes</p>
+            </div>
+            <div>
+              <div style="font-size: 3rem; font-weight: 800; color: var(--primary-light);" class="counter-val" data-target="99" data-suffix="%">0</div>
+              <p style="color: #94A3B8; font-weight: 600;">Satisfaction Rate</p>
+            </div>
+            <div>
+              <div style="font-size: 3rem; font-weight: 800; color: var(--success);" class="counter-val" data-target="24" data-suffix="/7">0</div>
+              <p style="color: #94A3B8; font-weight: 600;">Salem HQ Support</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 5: TRAVELER REVIEWS / TESTIMONIALS
+       ========================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-subtitle">
+          <i class="bi bi-chat-quote-fill text-accent"></i> Customer Stories
+        </div>
+        <h2 class="section-title">
+          What Our Travelers <span>Say</span>
+        </h2>
+        <p class="section-desc">
+          Read genuine reviews from families, couples, and solo travelers who booked their holidays with Stackly.
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 50px;">
+        
+        <div class="reveal delay-1" style="background: #FFFFFF; padding: 32px; border-radius: var(--radius-lg); border: 1px solid var(--border-light); box-shadow: var(--shadow-sm);">
+          <div style="color: #F59E0B; margin-bottom: 16px; font-size: 1.1rem;">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p style="color: var(--dark-body); font-style: italic; margin-bottom: 24px; font-size: 1.05rem;">
+            "Our trip to Yercaud and Munnar organized by the Stackly Salem team was flawless! The private cab was super comfortable and resort recommendations were 5-star."
+          </p>
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Traveler Avatar" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+            <div>
+              <strong style="display: block; color: var(--dark-heading);">Priya &amp; Karthik</strong>
+              <span style="font-size: 0.85rem; color: var(--muted);">Salem, Tamil Nadu</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal delay-2" style="background: #FFFFFF; padding: 32px; border-radius: var(--radius-lg); border: 1px solid var(--border-light); box-shadow: var(--shadow-sm);">
+          <div style="color: #F59E0B; margin-bottom: 16px; font-size: 1.1rem;">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p style="color: var(--dark-body); font-style: italic; margin-bottom: 24px; font-size: 1.05rem;">
+            "The 3D card flip on their website made exploring itineraries so fun, and the actual Alleppey houseboat experience matched every detail. 10/10 recommendation!"
+          </p>
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Traveler Avatar" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+            <div>
+              <strong style="display: block; color: var(--dark-heading);">Arunachalam R.</strong>
+              <span style="font-size: 0.85rem; color: var(--muted);">Coimbatore, India</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal delay-3" style="background: #FFFFFF; padding: 32px; border-radius: var(--radius-lg); border: 1px solid var(--border-light); box-shadow: var(--shadow-sm);">
+          <div style="color: #F59E0B; margin-bottom: 16px; font-size: 1.1rem;">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p style="color: var(--dark-body); font-style: italic; margin-bottom: 24px; font-size: 1.05rem;">
+            "Booked our family vacation to Ooty and Coonoor with Stackly. Very transparent pricing with zero surprise charges. The driver was knowledgeable and polite."
+          </p>
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Traveler Avatar" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+            <div>
+              <strong style="display: block; color: var(--dark-heading);">Deepika Sundaram</strong>
+              <span style="font-size: 0.85rem; color: var(--muted);">Bengaluru, India</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 6: LATEST TRAVEL BLOG PREVIEWS
+       ========================================== -->
+  <section class="section" style="background: rgba(248, 250, 252, 0.8);">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-subtitle">
+          <i class="bi bi-journal-bookmark-fill text-primary"></i> Travel Insights
+        </div>
+        <h2 class="section-title">
+          Latest Stories &amp; <span>Guides</span>
+        </h2>
+        <p class="section-desc">
+          Get insider tips on exploring South India’s hidden gems, hill stations, and cultural festivals.
+        </p>
+      </div>
+
+      <div class="blog-grid" style="margin-top: 50px;">
+        
+        <article class="blog-card reveal delay-1">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80" alt="Yercaud Salem Guide">
+            <span class="blog-category">Hill Stations</span>
+          </div>
+          <div class="blog-body">
+            <div>
+              <div class="blog-meta">
+                <span><i class="bi bi-calendar3"></i> July 20, 2026</span>
+                <span><i class="bi bi-person"></i> Stackly Team</span>
+              </div>
+              <h3 class="blog-title">
+                <a href="blog.html">Top 7 Secret Viewpoints in Yercaud, Salem You Must Visit</a>
+              </h3>
+              <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 18px;">
+                Discover Pagoda Point, Lady's Seat, and hidden coffee estate trails just a short drive from Salem city.
+              </p>
+            </div>
+            <a href="blog.html" class="btn btn-outline btn-sm">Read Full Guide <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card reveal delay-2">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=600&q=80" alt="Kerala Backwaters">
+            <span class="blog-category">Backwaters</span>
+          </div>
+          <div class="blog-body">
+            <div>
+              <div class="blog-meta">
+                <span><i class="bi bi-calendar3"></i> July 14, 2026</span>
+                <span><i class="bi bi-person"></i> Travel Expert</span>
+              </div>
+              <h3 class="blog-title">
+                <a href="blog.html">How to Choose the Perfect Alleppey Houseboat for Couples</a>
+              </h3>
+              <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 18px;">
+                A complete breakdown of luxury vs premium houseboats, food menus, and route maps in Kerala.
+              </p>
+            </div>
+            <a href="blog.html" class="btn btn-outline btn-sm">Read Full Guide <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card reveal delay-3">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80" alt="Tamil Nadu Temples">
+            <span class="blog-category">Heritage</span>
+          </div>
+          <div class="blog-body">
+            <div>
+              <div class="blog-meta">
+                <span><i class="bi bi-calendar3"></i> July 05, 2026</span>
+                <span><i class="bi bi-person"></i> Culture Guide</span>
+              </div>
+              <h3 class="blog-title">
+                <a href="blog.html">The Ultimate Dravidian Architecture &amp; Temple Trail Guide</a>
+              </h3>
+              <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 18px;">
+                Explore Tanjore Big Temple, Madurai Meenakshi, and Rameswaram with certified heritage historians.
+              </p>
+            </div>
+            <a href="blog.html" class="btn btn-outline btn-sm">Read Full Guide <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 7: NEWSLETTER & CTA
+       ========================================== -->
+  <section class="section" style="padding-bottom: 120px;">
+    <div class="container">
+      <div class="reveal-zoom" style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); border-radius: var(--radius-lg); padding: 60px 40px; color: #FFFFFF; text-align: center; position: relative; overflow: hidden; box-shadow: var(--shadow-lg);">
+        
+        <div style="position: absolute; top: -50px; right: -50px; width: 220px; height: 220px; background: rgba(255,255,255,0.1); border-radius: 50%;"></div>
+        
+        <span class="badge" style="background: rgba(255,255,255,0.2); color: #FFF; padding: 8px 18px; border-radius: 30px; font-weight: 700; margin-bottom: 16px; display: inline-block;">
+          <i class="bi bi-envelope-paper-fill"></i> Weekly Travel Perks
+        </span>
+        <h2 style="font-size: 2.5rem; color: #FFF; margin-bottom: 16px;">Subscribe for Exclusive Salem &amp; India Tour Discounts</h2>
+        <p style="max-width: 600px; margin: 0 auto 30px; color: rgba(255,255,255,0.85); font-size: 1.1rem;">
+          Get early access to festive package deals, seasonal discounts up to 30% off, and custom itinerary blueprints.
+        </p>
+
+        <form id="newsletterForm" onsubmit="event.preventDefault(); showToast('🎉 Thanks for subscribing to Stackly Travel updates!', 'success'); this.reset();" style="display: flex; max-width: 520px; margin: 0 auto; gap: 10px;">
+          <input type="email" placeholder="Enter your email address..." required style="flex: 1; padding: 16px 24px; border-radius: 40px; border: none; outline: none; font-size: 1rem;">
+          <button type="submit" class="btn btn-accent" style="white-space: nowrap;">Join Now <i class="bi bi-send"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SITE FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo mb-3">
+            <img class="brand-logo-image" src="assets/logo.png" alt="Stackly">
+          </a>
+          <p>
+            Stackly Travel &amp; Tours is a premier travel agency headquartered in Salem, Tamil Nadu, India. Providing authentic, high-converting holiday packages across India.
+          </p>
+          <div class="social-links">
+            <a href="404.html" class="social-icon"><i class="bi bi-facebook"></i></a>
+            <a href="404.html" class="social-icon"><i class="bi bi-instagram"></i></a>
+            <a href="404.html" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+            <a href="404.html" class="social-icon"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Stackly</a></li>
+            <li><a href="blog.html"><i class="bi bi-chevron-right"></i> Travel Blog</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact Us</a></li>
+            <li><a href="404.html"><i class="bi bi-chevron-right"></i> FAQs</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Top Destinations</h4>
+          <ul class="footer-links">
+            <li><a href="#popular-packages"><i class="bi bi-chevron-right"></i> Yercaud Salem</a></li>
+            <li><a href="#popular-packages"><i class="bi bi-chevron-right"></i> Munnar Tea Estate</a></li>
+            <li><a href="#popular-packages"><i class="bi bi-chevron-right"></i> Ooty Nilgiris</a></li>
+            <li><a href="#popular-packages"><i class="bi bi-chevron-right"></i> Alleppey Houseboats</a></li>
+            <li><a href="#popular-packages"><i class="bi bi-chevron-right"></i> Goa Beaches</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Salem HQ Address</h4>
+          <div class="footer-contact-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>Stackly Travel &amp; Tours HQ,<br>Junction Main Road, Five Roads,<br>Salem, Tamil Nadu - 636004, India</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-telephone-fill"></i>
+            <span>+91 427 8900 111 / +91 98427 55432</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-envelope-fill"></i>
+            <span>explore@stacklytravel.com</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Stackly Travel &amp; Tours. All rights reserved. Headquartered in Salem, Tamil Nadu, India.</p>
+        <div style="display: flex; gap: 20px;">
+          <a href="404.html">Privacy Policy</a>
+          <a href="404.html">Terms of Service</a>
+          <a href="404.html">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       MODALS (VIDEO PREVIEW & TOUR BOOKING)
+       ========================================== -->
+  <!-- Video Preview Modal -->
+  <div id="videoModal" class="modal-overlay">
+    <div class="modal-box">
+      <button id="closeVideoModal" class="modal-close"><i class="bi bi-x-lg"></i></button>
+      <h3 style="margin-bottom: 20px;">Stackly Destination Showcase</h3>
+      <div id="videoIframeBox"></div>
+    </div>
+  </div>
+
+  <!-- Tour Booking Form Modal -->
+  <div id="bookingModal" class="modal-overlay">
+    <div class="modal-box">
+      <button id="closeBookingModal" class="modal-close"><i class="bi bi-x-lg"></i></button>
+      <h3 style="margin-bottom: 6px;">Reserve Tour Package</h3>
+      <p id="selectedPackageName" style="color: var(--primary); font-weight: 700; margin-bottom: 24px;"></p>
+      
+      <form id="tourBookingForm">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" class="form-control" placeholder="e.g. Ramesh Kumar" required>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" class="form-control" placeholder="+91 98765 43210" required>
+          </div>
+          <div class="form-group">
+            <label>Travel Date</label>
+            <input type="date" class="form-control" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Special Requests or Pickup Location</label>
+          <textarea class="form-control" style="min-height:80px;" placeholder="e.g. Salem Junction Railway Station pickup..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-accent style-full" style="width: 100%;">Confirm Reservation Request <i class="bi bi-arrow-right"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/919842755432?text=Hi%20Stackly!%20I'm%20interested%20in%20a%20tour%20package." target="_blank" rel="noopener noreferrer" class="whatsapp-fab" id="whatsappFab" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+    <span class="whatsapp-fab-label">Chat Now</span>
+    <span class="whatsapp-fab-ripple"></span>
+  </a>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-chevron-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/flip-cards.js"></script>
+  <script src="js/search-filter.js"></script>
+  <script>
+    // Offer Countdown Timer — target: 5 days from now at midnight
+    (function() {
+      const storedEnd = localStorage.getItem('stacklyOfferEnd');
+      let endTime;
+      if (storedEnd) {
+        endTime = parseInt(storedEnd, 10);
+      } else {
+        endTime = Date.now() + 5 * 24 * 60 * 60 * 1000;
+        localStorage.setItem('stacklyOfferEnd', endTime);
+      }
+      function updateCountdown() {
+        const diff = Math.max(0, endTime - Date.now());
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+        const pad = n => String(n).padStart(2, '0');
+        document.getElementById('cdDays').textContent = pad(d);
+        document.getElementById('cdHours').textContent = pad(h);
+        document.getElementById('cdMins').textContent = pad(m);
+        document.getElementById('cdSecs').textContent = pad(s);
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    })();
+
+    // Set min date to today for search widget
+    const searchDateInput = document.getElementById('searchDate');
+    if (searchDateInput) {
+      const today = new Date().toISOString().split('T')[0];
+      searchDateInput.min = today;
+      searchDateInput.value = today;
+    }
+  </script>
+</body>
+</html>
